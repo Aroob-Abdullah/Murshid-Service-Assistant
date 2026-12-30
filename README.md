@@ -6,7 +6,7 @@ A small fictional service assistant that answers known questions about checking 
 **Developer:** Aroob Alosaili
 **Project type:** Individual cumulative course project (four days, one notebook)
 
-[![Open the notebook in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aroob-Abdullah/Murshid-LLM-Engineering/blob/main/notebooks/murshid.ipynb)
+[![Open the notebook in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Aroob-Abdullah/Murshid-Service-Assistant/blob/main/notebooks/murshid.ipynb)
 
 ## Problem and intended users
 
@@ -274,7 +274,7 @@ Output tokens include special tokens. I read each answer against the context: al
 ## Repository structure
 
 ```text
-Murshid-LLM-Engineering/
+Murshid-Service-Assistant/
 ├── README.md
 ├── notebooks/
 │   └── murshid.ipynb                  # the cumulative core project, Days 1-4
